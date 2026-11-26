@@ -49,7 +49,7 @@ Origem: RFC, seções 2 e 3 ([`docs/RFC 4.2.md`](https://github.com/ViniciusZnt/
 
 ## Regras de negócio
 
-- **RN01:** só documentos públicos, coletados do portal oficial do TST.
+- **RN01:** só documentos públicos, coletados da base oficial da Jurisprudência Nacional da Justiça do Trabalho (Falcão, `jurisprudencia.jt.jus.br`).
 - **RN03 / RN06:** o documento enviado pelo usuário nunca é armazenado nem indexado. O que fica no histórico é a estrutura argumentativa já revisada e os resultados ([[Segurança, Ética e LGPD|Segurança-Ética-e-LGPD]]).
 - **RN04:** toda decisão exibida tem número, tipo e link verificável.
 - **RN05:** o provimento é calculado na ingestão. Começou com regras textuais (regex) e hoje vem do classificador Jev, que também diz quem recorreu e a quem a decisão favorece ([[Avaliação e Validação|Avaliação-e-Validação]]).

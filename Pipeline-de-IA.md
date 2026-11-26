@@ -5,7 +5,7 @@ O JuriSight não é "um prompt num LLM". A IA está em várias etapas de um pipe
 ```mermaid
 flowchart LR
     subgraph dados["1. Dados (offline, Dagster)"]
-        c["Coleta<br/>portal do TST"] --> pgs[("Postgres<br/>69.349 acórdãos")]
+        c["Coleta<br/>Jurisprudência Nacional da JT"] --> pgs[("Postgres<br/>69.349 acórdãos")]
         pgs --> ch["SAC Chunking"] --> emb["Embeddings<br/>Poly-Vector"] --> qd[("Qdrant")]
         ch --> bm[("BM25")]
         pgs --> jev["Classificação do<br/>provimento (Jev)"] --> pgs
@@ -21,7 +21,7 @@ flowchart LR
 
 ## 1. Dados
 
-- **Fonte:** portal público de jurisprudência do TST (Falcão). A coleta (`scraper/`) usa `requests`, com intervalo adaptativo entre requisições (mínimo de 2 s, que aumenta sozinho quando há erro) e estado no banco para retomar de onde parou.
+- **Fonte:** a API pública da Jurisprudência Nacional da Justiça do Trabalho (Falcão, `jurisprudencia.jt.jus.br`). O portal exige uma sessão de navegador real (cookies anti-bot), que o *Session Minter* obtém com um Chromium headless. A coleta em si (`scraper/`) usa `requests`, com intervalo adaptativo entre requisições (mínimo de 2 s, que aumenta sozinho quando há erro) e estado no banco para retomar de onde parou.
 - **Acervo:** 69.349 acórdãos de 25 tribunais regionais (96% de 2025). Os dados são reais e foram coletados pelo projeto; nenhum dataset pronto foi usado.
 - **Orquestração:** em produção, a coleta, a indexação, o preparo dos filtros e a classificação rodam como jobs do **Dagster** (`pipeline/`), com fila de um run por vez e retomada ([[Infraestrutura e Deploy|Infraestrutura-e-Deploy]]).
 

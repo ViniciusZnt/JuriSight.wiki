@@ -2,7 +2,7 @@
 
 ## Dados usados pela IA
 
-- **Acervo:** só decisões judiciais **públicas**, coletadas do portal oficial do TST, com intervalo entre requisições (mínimo de 2 s, maior quando há erro) para não sobrecarregar a fonte.
+- **Acervo:** só decisões judiciais **públicas**, coletadas da base pública da Jurisprudência Nacional da Justiça do Trabalho (Falcão, `jurisprudencia.jt.jus.br`), com intervalo entre requisições (mínimo de 2 s, maior quando há erro) para não sobrecarregar a fonte.
 - **Documento do cliente (PDF):** processado **só em memória**, nunca gravado em disco nem em banco, e lido pelo LLM **local** (Ollama). Não vai para nenhuma API externa.
 - **O que vai para a OpenAI:** os textos públicos do acervo (para embeddings) e, na consulta, a estrutura argumentativa já revisada pelo advogado mais as ementas públicas do resultado. Nunca o PDF.
 - **O que fica guardado:** a conta (e-mail, nome e, se a pessoa quiser, telefone, OAB e papel) e o histórico de buscas, que guarda só a estrutura revisada e os resultados, nunca o documento.

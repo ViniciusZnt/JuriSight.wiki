@@ -13,7 +13,7 @@
 
 ## Em números
 
-- **69.349 acórdãos** de 25 tribunais, coletados do portal público do TST (dados próprios, não um dataset pronto).
+- **69.349 acórdãos** de 25 tribunais, coletados da base pública da Jurisprudência Nacional da Justiça do Trabalho (Falcão, `jurisprudencia.jt.jus.br`) (dados próprios, não um dataset pronto).
 - **~470 mil pontos** no Qdrant, em duas coleções (um por trecho de acórdão e um pela ementa de cada acórdão), mais um índice BM25 de 0,7 GB.
 - **Busca em 3 a 5 s** no acervo inteiro (era de 80 a 330 s na primeira versão; ver [[Decisões Técnicas|Decisões-Técnicas]]).
 - **Classificador de provimento com 96% de acerto** contra 64,5% da regra por regex (n = 200; ver [[Avaliação e Validação|Avaliação-e-Validação]]).

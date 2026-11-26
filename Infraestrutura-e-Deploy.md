@@ -4,6 +4,9 @@ Runbook completo, com comandos: [`docs/deploy/2026-11-01-deploy-vps.md`](https:/
 
 ## Ambiente de produção
 
+![C4 Implantação](images/c4/C4-Implantacao.png)
+
+
 - **Servidor:** VPS na MagnoHost (6 vCPU Ryzen 9 9950X, 16 GB de RAM, 160 GB NVMe), com Ubuntu e Docker.
 - **Endereço:** https://jurisight.16-5-6-82.sslip.io (HTTPS com certificado Let's Encrypt emitido e renovado automaticamente pelo Caddy, com HSTS).
 - **Orquestração:** Docker Compose ([`docker-compose.prod.yml`](https://github.com/ViniciusZnt/JuriSight/blob/main/docker-compose.prod.yml)).
