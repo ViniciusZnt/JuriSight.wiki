@@ -12,6 +12,7 @@
 - [[Qualidade e Testes|Qualidade-e-Testes]]
 - [[Segurança, Ética e LGPD|Segurança-Ética-e-LGPD]]
 - [[Como Executar|Como-Executar]]
+- [[Operação|Operação]]
 
 ---
 [Aplicação](https://jurisight.16-5-6-82.sslip.io) · [Repositório](https://github.com/ViniciusZnt/JuriSight) · [SonarCloud](https://sonarcloud.io/project/overview?id=ViniciusZnt_JuriSight)

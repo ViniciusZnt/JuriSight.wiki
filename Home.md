@@ -33,3 +33,4 @@
 | [[Qualidade e Testes|Qualidade-e-Testes]] | Testes automatizados, SonarCloud, Quality Gate |
 | [[Segurança, Ética e LGPD|Segurança-Ética-e-LGPD]] | Autenticação, proteção de dados, uso responsável de IA |
 | [[Como Executar|Como-Executar]] | Rodar localmente e em produção |
+| [[Operação|Operação]] | Manual de manutenção: coleta, indexação, filtros, Jev, Dagster, Grafana, backup |
