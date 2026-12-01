@@ -56,5 +56,5 @@ As metas foram definidas na RFC. A medição atual está em [[Avaliação e Vali
 |---|---|---|
 | Tempo de resposta da busca | < 30 s (meta 15 s) | **3 a 5 s** no acervo completo |
 | Documentos com fonte real citada | 100% | 100%: o sistema só mostra documentos indexados, com link e número do processo |
-| Qualidade da ordenação | Precision@5 ≥ 0,70 | Medida com nDCG@10 sobre o conjunto-ouro julgado por pessoas |
+| Qualidade da ordenação | Precision@5 ≥ 0,70 · Precision@10 ≥ 0,60 | **P@1 = 0,77** (IC95% 0,59–0,88; 30 teses julgadas por pessoa). P@5 e P@10 não foram medidos (ver [[Avaliação e Validação|Avaliação-e-Validação]]) |
 | Acerto do provimento | ≥ 0,90 | **96%** no classificador Jev (98,9% com confiança ≥ 0,8) |

@@ -16,6 +16,7 @@
 - **69.349 acórdãos** de 25 tribunais, coletados da base pública da Jurisprudência Nacional da Justiça do Trabalho (Falcão, `jurisprudencia.jt.jus.br`) (dados próprios, não um dataset pronto).
 - **~470 mil pontos** no Qdrant, em duas coleções (um por trecho de acórdão e um pela ementa de cada acórdão), mais um índice BM25 de 0,7 GB.
 - **Busca em 3 a 5 s** no acervo inteiro (era de 80 a 330 s na primeira versão; ver [[Decisões Técnicas|Decisões-Técnicas]]).
+- **1º resultado relevante em 77% das teses** (23 de 30, nota ≥ 2, julgado por pessoa; ver [[Avaliação e Validação|Avaliação-e-Validação]]).
 - **Classificador de provimento com 96% de acerto** contra 64,5% da regra por regex (n = 200; ver [[Avaliação e Validação|Avaliação-e-Validação]]).
 
 ## Navegação
@@ -26,7 +27,7 @@
 | [[Requisitos]] | Casos de uso, requisitos funcionais e não funcionais, regras de negócio, fluxos alternativos |
 | [[Arquitetura]] | Diagramas C4 (contexto, containers, componentes) do sistema como está hoje |
 | [[Pipeline de IA|Pipeline-de-IA]] | Dados → pré-processamento → modelos → busca híbrida → triagem por IA → resposta |
-| [[Avaliação e Validação|Avaliação-e-Validação]] | Conjunto-ouro, nDCG@10, testes estatísticos, acerto do classificador, latência |
+| [[Avaliação e Validação|Avaliação-e-Validação]] | Conjunto-ouro, P@1 julgado por pessoa, acerto do classificador, latência |
 | [[Decisões Técnicas|Decisões-Técnicas]] | Registro de decisões (ADR) e evolução em relação à RFC |
 | [[Infraestrutura e Deploy|Infraestrutura-e-Deploy]] | VPS, Docker Compose, HTTPS, CI/CD com runner self-hosted, Dagster, backup |
 | [[Observabilidade]] | Prometheus, Grafana, Loki, saúde dos serviços |
